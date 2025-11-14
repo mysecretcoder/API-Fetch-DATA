@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress REST API - Blog Posts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">WordPress Blog Posts</h1>
+                <p class="subtitle">Fetch and display posts using WordPress REST API</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="controls">
+                <button id="posts-btn" class="btn btn-primary">
+                    <span class="btn-text">Load Posts</span>
+                    <span class="btn-loader" style="display: none;"></span>
+                </button>
+                <button id="clear-btn" class="btn btn-secondary" style="display: none;">
+                    Clear Posts
+                </button>
+            </div>
+
+            <div id="posts-container" class="posts-container"></div>
+            
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading posts...</p>
+            </div>
+
+            <div id="error-message" class="error-message" style="display: none;">
+                <div class="error-icon">⚠</div>
+                <h3>Oops! Something went wrong</h3>
+                <p id="error-text"></p>
+            </div>
+
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">📝</div>
+                <h3>No Posts Loaded Yet</h3>
+                <p>Click the "Load Posts" button above to fetch blog posts from the WordPress REST API</p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 WordPress REST API Demo. Built with vanilla JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="api-main.js"></script>
+</body>
+</html>
